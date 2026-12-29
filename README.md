@@ -26,3 +26,8 @@ My Semester 1 C programming practice files and lab exercises at SASTRA Universit
 14. `inventory_binary_file.c` – Manages product records in a binary file and calculates total value.
 15. `array_sum_pointer.c` – Computes sum of array elements using pointers.
 16. `array_sum_malloc.c` – Computes sum of array elements using dynamic memory allocation.
+
+## How to Run
+```bash
+gcc filename.c -o output
+./output
